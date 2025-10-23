@@ -85,11 +85,24 @@ body{
 .group_imgbutton{
     display: flex;
 }
-.like{
-    max-width: 42px;
-    /* height: 42px; */
-    margin-right: 12px;
+.like {
+   border-radius: 8px;
+    width: 42px;
+    height: 42px;
     cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 5px 10px -3px rgba(18, 18, 18, 0.15);
+}
+#like_id {
+    border-radius: 8px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    transition:color 0.3s ease;
+    color: #888888;
+}
+#like_id.liked{
+    color:#FD3B41;
 }
 .corzina{
     max-width: 42px;

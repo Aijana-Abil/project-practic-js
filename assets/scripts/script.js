@@ -27,3 +27,10 @@
 // При наведении на любую карточку должно появляться точно такое же оформление, как у Sketch.
 // Иконка сердца становится активной (красной)
 // Внизу секции — кнопка “Load more”.
+const likedIcon = document.getElementById("like_id")
+
+if (likedIcon) {
+    likedIcon.addEventListener("click", function() {       
+        this.classList.toggle("liked")
+    })
+}
